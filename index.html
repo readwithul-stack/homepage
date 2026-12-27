@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한만커플 | 결혼 3년, 순자산 10억</title>
+<meta name="description" content="결혼 3년 만에 순자산 10억을 만든 부부의 짠테크, 부업, 투자 이야기">
+<style>
+@font-face{font-family:GmarketSans;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff) format('woff')}
+@font-face{font-family:GmarketSans;font-weight:700;font-display:swap;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff) format('woff')}
+:root{--blue:#1f5fff;--ink:#161616;--gray:#5c6270;--line:#e6e9f0;--soft:#f6f8fc}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:GmarketSans,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background:#fff;color:var(--ink);line-height:1.7;word-break:keep-all}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:9}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{color:var(--blue);font-weight:700;font-size:20px;text-decoration:none}
+nav a{color:var(--ink);text-decoration:none;font-size:14px;margin-left:18px}
+section{padding:72px 0;scroll-margin-top:64px}
+section.soft{background:var(--soft)}
+.eyebrow{color:var(--blue);font-weight:700;font-size:14px}
+h1{font-size:clamp(34px,7vw,58px);line-height:1.3;margin:12px 0 18px}
+h1 em{color:var(--blue);font-style:normal}
+h2{font-size:clamp(26px,4.5vw,36px);line-height:1.4;margin:8px 0 28px}
+h3{font-size:19px;margin-bottom:8px}
+p{color:var(--gray)}
+.btn{display:inline-block;background:var(--blue);color:#fff;border:0;border-radius:10px;padding:14px 24px;font-family:inherit;font-size:16px;font-weight:700;line-height:1.2;text-decoration:none;cursor:pointer}
+.btn.line{background:#fff;color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero .btn{margin:24px 8px 0 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid.two{grid-template-columns:repeat(2,1fr)}
+.grid.four{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.icon{font-size:34px;display:block;margin-bottom:10px}
+svg{width:100%;height:auto}
+label{display:block;font-size:14px;margin-bottom:12px}
+input{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;font:inherit;margin-top:4px}
+.result{font-size:24px;font-weight:700;margin-top:8px}
+.tabs button{background:#fff;border:1px solid var(--line);border-radius:8px 8px 0 0;padding:10px 16px;font-family:inherit;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:14px}
+th,td{border:1px solid var(--line);padding:10px;text-align:left}
+th{background:var(--soft)}
+ul{padding-left:20px;color:var(--gray)}
+.price{font-size:28px;font-weight:700;margin:10px 0 16px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:700}
+.note{font-size:13px;margin-top:16px}
+footer{padding:40px 0;border-top:1px solid var(--line);font-size:13px}
+@media(max-width:760px){
+  .hero,.grid,.grid.two,.grid.four{grid-template-columns:1fr}
+  nav{display:none}
+  section{padding:52px 0}
+}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="logo" href="#">👫 한만커플</a>
+  <nav><a href="#story">우리 이야기</a><a href="#tips">짠테크 팁</a><a href="#book">가계부</a><a href="#earn">부업·투자</a><a href="#shop">전자책</a></nav>
+</div></header>
+
+<section><div class="wrap hero">
+  <div>
+    <span class="eyebrow">💑 평범한 부부의 돈 모으기 기록</span>
+    <h1>결혼 3년,<br><em>순자산 10억</em> 💰</h1>
+    <p>적고, 아끼고, 더 벌고, 굴렸습니다. 우리 부부가 해 본 방법을 그대로 나눕니다.</p>
+    <a class="btn" href="#shop">가계부·전자책 보기</a>
+    <a class="btn line" href="#tips">무료 팁 먼저 보기</a>
+  </div>
+  <div class="card">
+    <h3>📈 우리의 3년</h3>
+    <svg viewBox="0 0 320 200" role="img" aria-label="3년 동안 순자산이 10억까지 늘어난 모습 (중간 연도는 예시)">
+      <g fill="#c9d8ff"><rect x="30" y="150" width="50" height="20" rx="6"/><rect x="100" y="120" width="50" height="50" rx="6"/><rect x="170" y="80" width="50" height="90" rx="6"/></g>
+      <rect x="240" y="30" width="50" height="140" rx="6" fill="#1f5fff"/>
+      <g font-size="13" text-anchor="middle" fill="#161616"><text x="55" y="190">결혼</text><text x="125" y="190">1년</text><text x="195" y="190">2년</text><text x="265" y="190">3년</text><text x="265" y="20" font-weight="700">10억</text></g>
+    </svg>
+    <p class="note">중간 연도의 막대 높이는 예시입니다.</p>
+  </div>
+</div></section>
+
+<section class="soft" id="story"><div class="wrap">
+  <span class="eyebrow">우리 이야기</span>
+  <h2>10억까지 걸어온 4단계 👣</h2>
+  <div class="grid four">
+    <div class="card"><span class="icon">📒</span><h3>1. 적기</h3><p>둘의 수입과 지출을 한 장에 모았어요.</p></div>
+    <div class="card"><span class="icon">🐷</span><h3>2. 아끼기</h3><p>새는 돈부터 막고 저축을 먼저 떼었어요.</p></div>
+    <div class="card"><span class="icon">💻</span><h3>3. 더 벌기</h3><p>블로그 CPA와 애드포스트에 도전했어요.</p></div>
+    <div class="card"><span class="icon">🏠</span><h3>4. 굴리기</h3><p>부동산과 주식으로 자산을 키웠어요.</p></div>
+  </div>
+</div></section>
+
+<section id="tips"><div class="wrap">
+  <span class="eyebrow">무료 짠테크 팁</span>
+  <h2>오늘부터 할 수 있는 6가지 ✂️</h2>
+  <div class="grid">
+    <div class="card"><span class="icon">🏦</span><h3>월급날 선저축</h3><p>쓰고 남은 돈이 아니라, 모으고 남은 돈을 씁니다.</p></div>
+    <div class="card"><span class="icon">🔁</span><h3>고정비 점검</h3><p>통신비, 보험료, 구독료는 한 번 줄이면 매달 아낍니다.</p></div>
+    <div class="card"><span class="icon">🍚</span><h3>장보기 목록</h3><p>냉장고를 먼저 보고, 목록에 있는 것만 삽니다.</p></div>
+    <div class="card"><span class="icon">💳</span><h3>생활비 통장 분리</h3><p>한 달 예산만 넣어 두면 남은 돈이 바로 보입니다.</p></div>
+    <div class="card"><span class="icon">⏳</span><h3>하루 미루기</h3><p>사고 싶은 물건은 하루 뒤에 다시 결정합니다.</p></div>
+    <div class="card"><span class="icon">💬</span><h3>부부 돈 회의</h3><p>한 달에 한 번, 같이 가계부를 보며 이야기합니다.</p></div>
+  </div>
+  <div class="card" style="margin-top:24px">
+    <h3>🧮 저축 계산기</h3>
+    <div class="grid two">
+      <label>한 달 저축액 (만원)<input id="m" type="number" min="0" value="200"></label>
+      <label>기간 (년)<input id="y" type="number" min="0" value="3"></label>
+    </div>
+    <p>이자를 뺀 원금만 모으면</p>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="soft" id="book"><div class="wrap">
+  <span class="eyebrow">구글 스프레드시트 가계부</span>
+  <h2>우리가 쓰는 가계부 미리보기 📒</h2>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true">지출 기록</button><button role="tab" aria-selected="false">월 예산</button><button role="tab" aria-selected="false">순자산</button>
+  </div>
+  <table class="sheet"><tr><th>날짜</th><th>항목</th><th>금액</th></tr><tr><td>1일</td><td>장보기</td><td>52,000원</td></tr><tr><td>2일</td><td>교통</td><td>14,000원</td></tr><tr><td>3일</td><td>외식</td><td>38,000원</td></tr></table>
+  <table class="sheet" hidden><tr><th>분류</th><th>예산</th><th>남은 돈</th></tr><tr><td>식비</td><td>600,000원</td><td>240,000원</td></tr><tr><td>생활</td><td>300,000원</td><td>110,000원</td></tr><tr><td>용돈</td><td>400,000원</td><td>150,000원</td></tr></table>
+  <table class="sheet" hidden><tr><th>구분</th><th>내용</th><th>금액</th></tr><tr><td>자산</td><td>예금·투자</td><td>5,000만원</td></tr><tr><td>부채</td><td>대출</td><td>2,000만원</td></tr><tr><td>순자산</td><td>자산 − 부채</td><td>3,000만원</td></tr></table>
+  <p class="note">화면 속 금액은 예시입니다.</p>
+  <div class="grid" style="margin-top:20px">
+    <div class="card"><h3>✏️ 그날 바로 적기</h3><p>결제하고 바로 적으면 빠뜨리지 않아요.</p></div>
+    <div class="card"><h3>🗂️ 분류는 단순하게</h3><p>항목이 적을수록 오래 씁니다.</p></div>
+    <div class="card"><h3>📅 월말에 같이 보기</h3><p>다음 달 예산을 둘이 정합니다.</p></div>
+  </div>
+</div></section>
+
+<section id="earn"><div class="wrap">
+  <span class="eyebrow">부업과 투자</span>
+  <h2>우리가 해 본 것들 💸</h2>
+  <div class="grid two">
+    <div class="card"><span class="icon">✍️</span><h3>블로그 CPA</h3><p>글을 보고 신청 같은 행동이 일어나면 수익이 생기는 방식입니다.</p></div>
+    <div class="card"><span class="icon">📰</span><h3>애드포스트</h3><p>네이버 블로그에 붙는 광고로 수익을 얻는 방식입니다.</p></div>
+    <div class="card"><span class="icon">🏢</span><h3>부동산 (아파트)</h3><p>감당할 수 있는 대출인지부터 따져 봅니다.</p></div>
+    <div class="card"><span class="icon">📊</span><h3>주식</h3><p>생활비가 아닌 여유 자금으로, 나눠서 투자합니다.</p></div>
+  </div>
+  <p class="note">부부의 경험 공유이며 특정 종목이나 매물을 추천하지 않습니다. 투자 결과는 사람마다 다르고 원금을 잃을 수 있습니다.</p>
+</div></section>
+
+<section class="soft" id="shop"><div class="wrap">
+  <span class="eyebrow">전자책</span>
+  <h2>10억 부부의 돈 관리법 📘</h2>
+  <div class="grid four">
+    <div class="card"><h3>1장</h3><p>부부 돈 합치기와 가계부</p></div>
+    <div class="card"><h3>2장</h3><p>새는 돈 막는 짠테크</p></div>
+    <div class="card"><h3>3장</h3><p>월급 밖에서 버는 부업</p></div>
+    <div class="card"><h3>4장</h3><p>부동산·주식 시작하기</p></div>
+  </div>
+  <div class="grid two" style="margin-top:24px">
+    <div class="card"><h3>😵 읽기 전</h3><ul><li>돈이 어디로 가는지 모름</li><li>돈 이야기만 하면 다툼</li><li>무엇부터 할지 막막함</li></ul></div>
+    <div class="card"><h3>😊 목표하는 모습</h3><ul><li>한 달 지출이 한눈에 보임</li><li>부부가 같은 목표를 정함</li><li>순서대로 하나씩 실천</li></ul></div>
+  </div>
+  <div class="grid" style="margin-top:24px">
+    <div class="card"><h3>📒 가계부</h3><div class="price">9,900원</div><button class="btn line buy">구매하기</button></div>
+    <div class="card"><h3>📘 전자책</h3><div class="price">17,900원</div><button class="btn line buy">구매하기</button></div>
+    <div class="card"><h3>💝 묶음</h3><div class="price">23,900원</div><button class="btn buy">함께 구매하기</button></div>
+  </div>
+  <p class="note">판매 준비 중입니다. 가격과 구성은 바뀔 수 있습니다.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>자주 묻는 질문 🙋</h2>
+  <details><summary>지금 구매할 수 있나요?</summary><p>아직 결제를 준비하고 있어요.</p></details>
+  <details><summary>따라 하면 10억을 모을 수 있나요?</summary><p>결과는 소득과 상황, 시장에 따라 다르며 보장할 수 없어요.</p></details>
+  <details><summary>엑셀을 잘 몰라도 되나요?</summary><p>금액을 적는 것부터 시작하면 됩니다.</p></details>
+</div></section>
+
+<footer><div class="wrap"><p>© 한만커플 · 사업자 정보와 환불 규정은 판매 시작 전에 안내합니다.</p></div></footer>
+
+<script>
+const m=document.getElementById('m'),y=document.getElementById('y'),out=document.getElementById('out');
+function calc(){
+  const t=Math.max(0,Math.round((+m.value||0)*12*(+y.value||0)));
+  const eok=Math.floor(t/10000),man=t%10000;
+  out.textContent='💰 '+(eok?eok+'억 ':'')+(man||!eok?man.toLocaleString()+'만':'')+'원';
+}
+m.oninput=y.oninput=calc;calc();
+const tabs=[...document.querySelectorAll('[role=tab]')],sheets=document.querySelectorAll('.sheet');
+tabs.forEach((b,i)=>b.onclick=()=>{
+  tabs.forEach((t,j)=>{t.setAttribute('aria-selected',i===j);sheets[j].hidden=i!==j});
+});
+document.querySelectorAll('.buy').forEach(b=>b.onclick=()=>alert('결제 준비 중입니다. 조금만 기다려 주세요!'));
+</script>
+</body>
+</html>
